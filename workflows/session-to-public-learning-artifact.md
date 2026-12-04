@@ -240,3 +240,20 @@ If work continues later:
 ## Success condition
 
 The workflow succeeds when a learner can benefit from the public artifact without access to the private project, while the important reasoning, verification, and human-learning goals remain intact.
+
+## Capture learning from current and historical work
+
+The following reusable learning tags extend the session-to-public workflow:
+
+- `[observe]` captures educationally valuable actions during current work without interrupting the project with unsolicited lessons.
+- `[grab]` is its retrospective variant: retrieve accessible earlier generated data, such as prior logs, notes, conversations or outputs, and convert useful knowledge into teaching lessons.
+- `[standby]` preserves learning summaries and prepared lessons for later review.
+- `[teach]` turns those records into explanations, practical exercises and verification activities, immediately when requested or after deferred review.
+
+For either capture route, record the objective, action and rationale, source/date, actual result, mistakes and corrections, precautions, unresolved questions and evidence status. Distinguish proposed, attempted and verified work; report missing sources rather than reconstructing them as fact. Avoid duplicate captures and preserve correction history. Do not capture secrets or unnecessary personal information.
+
+Example: during a generic software setup, record a diagnostic command and its actual output with `[observe]`. Later, use `[grab]` to recover an older troubleshooting note and compare it with the verified result. Prepare a lesson explaining the command, its purpose, safe execution and how to interpret its output; defer it with `[standby]` or study it with `[teach]`.
+
+Practice: choose one current task and one historical record, classify their evidence, draft a lesson and independently verify one claim. Explain the action in your own words and reproduce it safely in an appropriate environment. Untested reproduction or diagnosis remains learning debt; AI-generated teaching material alone does not establish mastery.
+
+Capture is an active-session workflow, not a guarantee of autonomous recording, persistent storage, or access to every historical source. Public derivatives must still follow the sanitization and human-publication review rules above.
