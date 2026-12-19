@@ -36,6 +36,10 @@ Recommended deck rhythm:
 
 - [`evolving-local-agents-without-model-dependence.md`](evolving-local-agents-without-model-dependence.md) — teaches how verified FAQs, scripted workflows, source-linked memory, and permissions can make a local assistant useful without remote model dependence.
 
+## Visual art and image editing
+
+- [MSS Art Workshop](mss-art-workshop/README.md) — practice a controlled change to a character, an effect or a place with [copyable prompts and editable guides](mss-art-workshop/prompt-cards.md). Compare the source, annotated reference and result.
+
 ## Reusable model
 
 Use [`../../templates/lesson-model-template.md`](../../templates/lesson-model-template.md) when creating future HLAPM lessons.
