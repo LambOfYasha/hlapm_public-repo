@@ -32,3 +32,14 @@ Suggested progression:
 
 - [Reconcile AI Memory with Human Review](reconcile-ai-memory-with-human-review.md) — compare provider summaries, preserve scope and supersession, and obtain acceptance of each exact public-conversion instance.
 
+## Local agents (proposed)
+
+- [Verified Agent Evolution](verified-agent-evolution.md) — safe workflow for converting manuals, templates, registered skills and tested procedures into a bounded agent profile, with review and rollback.
+
+## Local-first infrastructure (proposed)
+
+- [Verify a Local-First Workflow Before Replacing Subscriptions](verified-local-first-transition.md) — map dependencies, preserve and restore real work, test one offline capability, measure full costs, check applicable rules, and record learner evidence before expanding infrastructure.
+
+## Distributed AI worker networks (proposed)
+
+- [Build a Small AI Worker Network Without Losing Human Control](low-cost-ai-worker-network.md) — design a coordinator and bounded workers, prove permissions, job recovery and human approval, and scale from existing equipment using measured evidence.
