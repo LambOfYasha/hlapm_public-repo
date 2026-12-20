@@ -28,6 +28,10 @@ Suggested progression:
 
 - [Generic Preprep to Specialized Production](generic-preprep-to-specialized-production.md) — separates reusable, project-neutral scaffolding from context-aware prep, production, and validation; includes provider portability, privacy gates, semantic roles, and human capability evidence.
 
+## Memory reconciliation and human review
+
+- [Reconcile AI Memory with Human Review](reconcile-ai-memory-with-human-review.md) — compare provider summaries, preserve scope and supersession, and obtain acceptance of each exact public-conversion instance.
+
 ## Local agents (proposed)
 
 - [Verified Agent Evolution](verified-agent-evolution.md) — safe workflow for converting manuals, templates, registered skills and tested procedures into a bounded agent profile, with review and rollback.

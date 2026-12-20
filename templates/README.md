@@ -36,6 +36,10 @@ The first full lesson built from this model is [`docs/lessons/portable-ai-memory
 
 - [content-preprep-packet-template.md](content-preprep-packet-template.md) — blank, provider-portable packet for generic disclaimers, reader guidance, semantic roles, metadata, prep handoff questions, accessibility, and validation.
 
+## Public conversion review
+
+- [Public Conversion Review](public-conversion-review.md) — privately review exact candidate versions and authorize one specific public action per instance.
+
 ## Local agent blueprint (proposed)
 
 - [local-agent-blueprint-template.md](local-agent-blueprint-template.md) — reusable worksheet for knowledge, procedures, capability grants, scope, testing, fallback, provenance and safe agent evolution.
